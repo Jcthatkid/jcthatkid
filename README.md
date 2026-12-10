@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm JC That Kid 👋
 
-<!--
-**Jcthatkid/jcthatkid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Process Engineer in Austin, TX. I like building things, taking them apart, and figuring out how they actually work.
 
-Here are some ideas to get you started:
+## What I'm into
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Homelab** — 3-node Docker Swarm, Ubuntu, Tailscale, and Cloudflare, with PuchiFlix on Jellyfin
+- **SC-350 3D viewer** — an interactive exploded view of the Nordson ASYMTEK SC-350, built for floor techs
+- **A&J Golf Simulator** — a mobile golf simulator rental in Austin, run with my wife Alegna
+- **Home Assistant** — smart home stuff, just for fun
+
+## What I build with
+
+Python · React · Docker · Three.js
